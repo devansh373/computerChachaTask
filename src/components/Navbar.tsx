@@ -1,25 +1,4 @@
-// "use client";
 
-// const Navbar = () => {
-//   return (
-//     <nav className="flex justify-between items-center py-6 px-4 md:px-12 lg:px-20 text-white ">
-//       <div className=" font-semibold  text-sm text-[#FEFAEE]">ERICA JONES</div>
-//       <span className="block md:hidden text-3xl scale-x-[1.5] font-extralight">=</span>
-//       <ul className="hidden md:flex gap-6 text-sm text-[#FEFAEE99] font-medium">
-//         <li>ABOUT ME</li>
-//         <li>PORTFOLIO</li>
-//         <li>SKILLS</li>
-//         <li>SERVICES</li>
-//         <li>TESTIMONIALS</li>
-//       </ul>
-//       <button className="hidden md:block bg-[#FEFAEE] text-[#171717] px-6 py-3 rounded-full text-sm font-medium">
-//         GET IN TOUCH
-//       </button>
-//     </nav>
-//   );
-// };
-
-// export default Navbar;
 
 "use client";
 

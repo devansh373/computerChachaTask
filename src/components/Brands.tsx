@@ -9,10 +9,7 @@ const Brands = () => {
       style={{
         backgroundImage:
           "linear-gradient(355deg, #FFFAEF 24.53%, #FCD68B 37.59%, #F9784C 50.72%, #9C356D 62.85%, #171717 76.83%)",
-        //   backgroundPosition:"0vw 40vh ",
-        //   backgroundSize:"100% 20%",
-        //   backgroundRepeat:"no-repeat",
-        //   backgroundColor:"#171717"
+     
       }}
     >
       <div className="flex flex-wrap justify-around items-center  min-w-[100vw] translate-x-[-5%] md:min-w-full">
